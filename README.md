@@ -1,5 +1,13 @@
 # AgentSync · 에이전트싱크
 
+[**Join the English-language Galaxy test**](https://docs.google.com/forms/d/e/1FAIpQLSd1E2cYV6b3ux5J-I905064p43b0Aq3u7Kvq6a9ncfEufli_Q/viewform) · [14-day test guide](https://github.com/delightflow/recording-sync/issues/1) · [English website](https://delightflow.github.io/recording-sync/en/)
+
+**Find the deadline in a client call without uploading every file by hand.** A practicing Korean patent attorney built AgentSync to back up recordings from a selected Galaxy folder to your own Google Drive. The connected Windows app transcribes the files.
+
+We're recruiting English speakers using a Galaxy with Android 13 or later. Try a short voice memo in a separate test folder. No real calls or customer data are needed. Enter your Google Play email only in the form. The waitlist is free. Invitations depend on region and Play availability. A paid closed test normally requires a purchase. The planned US price is $10 once.
+
+---
+
 **현직 변리사가 직접 만든 갤럭시 녹음 자동 백업·전사 도구입니다.**
 
 “지난번 통화에서 도면은 언제까지 보내기로 했죠?” 메일에 ‘통화한 대로’라는 말만 남으면 결국 녹음을 다시 찾게 됩니다. 6개월간 쌓인 통화 녹음을 업무에 활용하면서 매번 파일을 옮기고 전사본을 복사하는 일을 줄이려고 만들었습니다.
@@ -8,7 +16,7 @@
 
 [테스터로 신청하기](https://docs.google.com/forms/d/e/1FAIpQLSd1E2cYV6b3ux5J-I905064p43b0Aq3u7Kvq6a9ncfEufli_Q/viewform) · [English overview](https://delightflow.github.io/recording-sync/en/)
 
-Android 13 이상 갤럭시에서 샘플 녹음으로 시험해 주실 분을 찾습니다. 설치 링크가 열리면 신청한 이메일로 안내합니다. Play에서 참여를 선택한 뒤 14일 동안 참여를 유지해 주세요. 사전 신청은 무료이고 유료 앱 비공개 테스트에는 구매가 필요할 수 있습니다. 예정 가격은 한국 9,900원, 미국 US$10입니다.
+Android 13 이상 갤럭시에서 샘플 녹음으로 시험해 주실 분을 찾습니다. 설치 링크가 열리면 신청한 이메일로 안내합니다. Play에서 참여를 선택한 뒤 14일 동안 참여를 유지해 주세요. [14일 테스트 가이드](https://github.com/delightflow/recording-sync/issues/1)에서 샘플 문장을 확인하세요. 사전 신청은 무료이고 유료 앱 비공개 테스트는 원칙적으로 구매가 필요합니다. 예정 가격은 한국 9,900원, 미국 US$10입니다.
 
 고객 통화나 이메일 주소를 공개 이슈에 올리지 마세요. 신청서에는 Google Play 계정 이메일만 받습니다.
 
