@@ -4,7 +4,7 @@
 
 **Find the deadline in a client call without uploading every file by hand.** A practicing Korean patent attorney built AgentSync to back up recordings from a selected Galaxy folder to your own Google Drive. The connected Windows app transcribes the files.
 
-We're recruiting English speakers using a Galaxy with Android 13 or later. Try a short voice memo in a separate test folder. No real calls or customer data are needed. Enter your Google Play email only in the form. The waitlist is free. Invitations depend on region and Play availability. A paid closed test normally requires a purchase. The planned US price is $10 once.
+We're recruiting English speakers using a Galaxy with Android 13 or later. Try a short voice memo in a separate test folder. No real calls or customer data are needed. Enter your Google Play email only in the form. The waitlist is free. Invitations depend on region and Play availability. No purchase is required to test the free features. We plan to offer 30 automatic transcriptions each month for free and a one-time US$10 Pro upgrade in the US for unlimited local transcription counts. Optional cloud transcription will be billed separately.
 
 ---
 
@@ -16,7 +16,7 @@ We're recruiting English speakers using a Galaxy with Android 13 or later. Try a
 
 [테스터로 신청하기](https://docs.google.com/forms/d/e/1FAIpQLSd1E2cYV6b3ux5J-I905064p43b0Aq3u7Kvq6a9ncfEufli_Q/viewform) · [English overview](https://delightflow.github.io/recording-sync/en/)
 
-Android 13 이상 갤럭시에서 샘플 녹음으로 시험해 주실 분을 찾습니다. 설치 링크가 열리면 신청한 이메일로 안내합니다. Play에서 참여를 선택한 뒤 14일 동안 참여를 유지해 주세요. [14일 테스트 가이드](https://github.com/delightflow/recording-sync/issues/1)에서 샘플 문장을 확인하세요. 사전 신청은 무료이고 유료 앱 비공개 테스트는 원칙적으로 구매가 필요합니다. 예정 가격은 한국 9,900원, 미국 US$10입니다.
+Android 13 이상 갤럭시에서 샘플 녹음으로 시험해 주실 분을 찾습니다. 설치 링크가 열리면 신청한 이메일로 안내합니다. Play에서 참여를 선택한 뒤 14일 동안 참여를 유지해 주세요. [14일 테스트 가이드](https://github.com/delightflow/recording-sync/issues/1)에서 샘플 문장을 확인하세요. 사전 신청과 기본 기능 테스트는 무료입니다. 월 30건 자동 전사까지 무료로 제공하고, Pro는 1회 구매(한국 9,900원, 미국 US$10)로 로컬 전사 건수 제한을 해제할 예정입니다. 선택형 클라우드 전사는 별도 과금 예정입니다.
 
 고객 통화나 이메일 주소를 공개 이슈에 올리지 마세요. 신청서에는 Google Play 계정 이메일만 받습니다.
 
